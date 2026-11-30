@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Love Website Gift</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating Hearts Canvas -->
+    <div id="hearts-container"></div>
+
+    <!-- Top-left Customize Button -->
+    <button
+      id="customize-toggle"
+      class="customize-btn"
+      title="Customize Website"
+    >
+      ⚙️ Customize
+    </button>
+
+    <!-- Main Card Container -->
+    <main class="app-container">
+      <!-- SCREEN 1: YES OR NO -->
+      <section id="screen-question" class="screen active">
+        <div class="cat-wrapper" id="cat-mascot">
+          <svg viewBox="0 0 200 180" class="cat-svg" id="cat-svg">
+            <path
+              d="M45 75 L35 25 L80 50 Z"
+              fill="#ffffff"
+              stroke="#3d2c2e"
+              stroke-width="5"
+              stroke-linejoin="round"
+            />
+            <path d="M50 67 L43 36 L72 52 Z" fill="#ffb6c1" />
+            <path
+              d="M155 75 L165 25 L120 50 Z"
+              fill="#ffffff"
+              stroke="#3d2c2e"
+              stroke-width="5"
+              stroke-linejoin="round"
+            />
+            <path d="M150 67 L157 36 L128 52 Z" fill="#ffb6c1" />
+            <path
+              d="M62 175 L62 135 C62 125 45 120 45 95 C45 60 70 45 100 45 C130 45 155 60 155 95 C155 120 138 125 138 135 L138 175"
+              fill="#ffffff"
+              stroke="#3d2c2e"
+              stroke-width="5"
+              stroke-linecap="round"
+            />
+            <line
+              x1="30"
+              y1="88"
+              x2="50"
+              y2="91"
+              stroke="#3d2c2e"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <line
+              x1="28"
+              y1="100"
+              x2="48"
+              y2="99"
+              stroke="#3d2c2e"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <line
+              x1="170"
+              y1="88"
+              x2="150"
+              y2="91"
+              stroke="#3d2c2e"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <line
+              x1="172"
+              y1="100"
+              x2="152"
+              y2="99"
+              stroke="#3d2c2e"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <ellipse
+              cx="66"
+              cy="103"
+              rx="9"
+              ry="5"
+              fill="#ff9eb5"
+              opacity="0.7"
+            />
+            <ellipse
+              cx="134"
+              cy="103"
+              rx="9"
+              ry="5"
+              fill="#ff9eb5"
+              opacity="0.7"
+            />
+            <g id="cat-eyes-normal">
+              <circle cx="76" cy="90" r="6.5" fill="#3d2c2e" />
+              <circle cx="74" cy="88" r="2.2" fill="#ffffff" />
+              <circle cx="124" cy="90" r="6.5" fill="#3d2c2e" />
+              <circle cx="122" cy="88" r="2.2" fill="#ffffff" />
+            </g>
+            <g id="cat-eyes-pleading" style="display: none">
+              <circle cx="76" cy="90" r="8.5" fill="#3d2c2e" />
+              <circle cx="73" cy="87" r="3.5" fill="#ffffff" />
+              <circle cx="79" cy="92" r="1.8" fill="#ffffff" />
+              <circle cx="124" cy="90" r="8.5" fill="#3d2c2e" />
+              <circle cx="121" cy="87" r="3.5" fill="#ffffff" />
+              <circle cx="127" cy="92" r="1.8" fill="#ffffff" />
+              <path
+                d="M65 78 L82 82"
+                stroke="#3d2c2e"
+                stroke-width="3.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M135 78 L118 82"
+                stroke="#3d2c2e"
+                stroke-width="3.5"
+                stroke-linecap="round"
+              />
+            </g>
+            <path
+              d="M90 94 Q95 101 100 94 Q105 101 110 94"
+              fill="none"
+              stroke="#3d2c2e"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <path d="M95 97 Q100 108 105 97 Z" fill="#ff758f" />
+          </svg>
+        </div>
+
+        <h1 id="question-title" class="question-text">
+          Will you be my Girlfriend? 💕
+        </h1>
+
+        <div class="buttons-arena" id="buttons-arena">
+          <button id="btn-yes" class="btn-yes">YES</button>
+          <button id="btn-no" class="btn-no">NO</button>
+        </div>
+      </section>
+
+      <!-- SCREEN 2: GIFT SELECTION -->
+      <section id="screen-gifts" class="screen">
+        <h1 id="yes-title" class="yes-header">
+          I knew you'd say yes <span class="heart-beat">💕</span>
+        </h1>
+
+        <div class="cat-love-wrapper">
+          <svg viewBox="0 0 240 160" class="cat-love-svg">
+            <path
+              d="M105 55 L110 22 L135 45 Z"
+              fill="#ffffff"
+              stroke="#3d2c2e"
+              stroke-width="4.5"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M140 50 L165 25 L162 62 Z"
+              fill="#ffffff"
+              stroke="#3d2c2e"
+              stroke-width="4.5"
+              stroke-linejoin="round"
+            />
+            <path d="M148 52 L160 34 L158 56 Z" fill="#ffb6c1" />
+            <path
+              d="M60 115 C60 80 95 45 135 48 C165 50 180 75 170 105 C160 130 120 135 80 130"
+              fill="#ffffff"
+              stroke="#3d2c2e"
+              stroke-width="4.5"
+              stroke-linecap="round"
+            />
+            <circle cx="115" cy="76" r="5.5" fill="#3d2c2e" />
+            <circle cx="113" cy="74" r="2" fill="#ffffff" />
+            <circle cx="148" cy="84" r="5.5" fill="#3d2c2e" />
+            <circle cx="146" cy="82" r="2" fill="#ffffff" />
+            <ellipse
+              cx="106"
+              cy="86"
+              rx="7"
+              ry="4"
+              fill="#ff9eb5"
+              opacity="0.8"
+            />
+            <ellipse
+              cx="152"
+              cy="96"
+              rx="7"
+              ry="4"
+              fill="#ff9eb5"
+              opacity="0.8"
+            />
+            <path
+              d="M124 83 Q128 89 132 84 Q135 90 140 86"
+              fill="none"
+              stroke="#3d2c2e"
+              stroke-width="3.5"
+              stroke-linecap="round"
+            />
+            <path
+              d="M168 65 C168 55 182 52 188 62 C194 52 208 55 208 65 C208 80 188 92 188 92 C188 92 168 80 168 65 Z"
+              fill="#ff758f"
+              stroke="#d64560"
+              stroke-width="2"
+            />
+            <path
+              d="M82 42 C82 35 91 33 95 40 C99 33 108 35 108 42 C108 52 95 60 95 60 C95 60 82 52 82 42 Z"
+              fill="#ff758f"
+            />
+            <path
+              d="M150 22 C150 17 156 16 159 20 C162 16 168 17 168 22 C168 29 159 34 159 34 C159 34 150 29 150 22 Z"
+              fill="#ff758f"
+            />
+          </svg>
+        </div>
+
+        <div class="gifts-grid">
+          <button class="gift-card" data-gift="1">
+            <span class="gift-sparkle">💗</span>
+            <div class="gift-box-visual">
+              <svg
+                viewBox="0 0 100 100"
+                class="pink-gift-svg"
+                aria-hidden="true"
+              >
+                <!-- Bow -->
+                <path
+                  d="M50 28 C42 14 24 14 26 26 C28 34 42 32 50 30 Z"
+                  fill="#ff7597"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M50 28 C58 14 76 14 74 26 C72 34 58 32 50 30 Z"
+                  fill="#ff7597"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="50"
+                  cy="29"
+                  r="5"
+                  fill="#ff9eb5"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                />
+                <!-- Box Lid -->
+                <rect
+                  x="18"
+                  y="32"
+                  width="64"
+                  height="16"
+                  rx="5"
+                  fill="#ff9ebb"
+                  stroke="#c93b60"
+                  stroke-width="2.8"
+                />
+                <rect
+                  x="45"
+                  y="32"
+                  width="10"
+                  height="16"
+                  fill="#ff6b93"
+                  stroke="#c93b60"
+                  stroke-width="2.2"
+                />
+                <!-- Box Base -->
+                <rect
+                  x="22"
+                  y="48"
+                  width="56"
+                  height="38"
+                  rx="6"
+                  fill="#ffb8cf"
+                  stroke="#c93b60"
+                  stroke-width="2.8"
+                />
+                <rect
+                  x="45"
+                  y="48"
+                  width="10"
+                  height="38"
+                  fill="#ff6b93"
+                  stroke="#c93b60"
+                  stroke-width="2.2"
+                />
+                <!-- Cute Heart on Box -->
+                <path
+                  d="M50 75 C50 75 39 68 39 62 C39 58.5 42 56.5 45 56.5 C47.3 56.5 49 58 50 59.8 C51 58 52.7 56.5 55 56.5 C58 56.5 61 58.5 61 62 C61 68 50 75 50 75 Z"
+                  fill="#fff0f5"
+                  stroke="#c93b60"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+            <span class="gift-label">GIFT 1</span>
+            <span class="gift-sub">Song &amp; Video</span>
+          </button>
+
+          <button class="gift-card" data-gift="2">
+            <span class="gift-sparkle">✨</span>
+            <div class="gift-box-visual">
+              <svg
+                viewBox="0 0 100 100"
+                class="pink-gift-svg"
+                aria-hidden="true"
+              >
+                <!-- Bow -->
+                <path
+                  d="M50 28 C42 14 24 14 26 26 C28 34 42 32 50 30 Z"
+                  fill="#ff7597"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M50 28 C58 14 76 14 74 26 C72 34 58 32 50 30 Z"
+                  fill="#ff7597"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="50"
+                  cy="29"
+                  r="5"
+                  fill="#ff9eb5"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                />
+                <!-- Box Lid -->
+                <rect
+                  x="18"
+                  y="32"
+                  width="64"
+                  height="16"
+                  rx="5"
+                  fill="#ff9ebb"
+                  stroke="#c93b60"
+                  stroke-width="2.8"
+                />
+                <rect
+                  x="45"
+                  y="32"
+                  width="10"
+                  height="16"
+                  fill="#ff6b93"
+                  stroke="#c93b60"
+                  stroke-width="2.2"
+                />
+                <!-- Box Base -->
+                <rect
+                  x="22"
+                  y="48"
+                  width="56"
+                  height="38"
+                  rx="6"
+                  fill="#ffb8cf"
+                  stroke="#c93b60"
+                  stroke-width="2.8"
+                />
+                <rect
+                  x="45"
+                  y="48"
+                  width="10"
+                  height="38"
+                  fill="#ff6b93"
+                  stroke="#c93b60"
+                  stroke-width="2.2"
+                />
+                <!-- Cute Heart on Box -->
+                <path
+                  d="M50 75 C50 75 39 68 39 62 C39 58.5 42 56.5 45 56.5 C47.3 56.5 49 58 50 59.8 C51 58 52.7 56.5 55 56.5 C58 56.5 61 58.5 61 62 C61 68 50 75 50 75 Z"
+                  fill="#fff0f5"
+                  stroke="#c93b60"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+            <span class="gift-label">GIFT 2</span>
+            <span class="gift-sub">Sweet Memories</span>
+          </button>
+
+          <button class="gift-card" data-gift="3">
+            <span class="gift-sparkle">💘</span>
+            <div class="gift-box-visual">
+              <svg
+                viewBox="0 0 100 100"
+                class="pink-gift-svg"
+                aria-hidden="true"
+              >
+                <!-- Bow -->
+                <path
+                  d="M50 28 C42 14 24 14 26 26 C28 34 42 32 50 30 Z"
+                  fill="#ff7597"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M50 28 C58 14 76 14 74 26 C72 34 58 32 50 30 Z"
+                  fill="#ff7597"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="50"
+                  cy="29"
+                  r="5"
+                  fill="#ff9eb5"
+                  stroke="#c93b60"
+                  stroke-width="2.5"
+                />
+                <!-- Box Lid -->
+                <rect
+                  x="18"
+                  y="32"
+                  width="64"
+                  height="16"
+                  rx="5"
+                  fill="#ff9ebb"
+                  stroke="#c93b60"
+                  stroke-width="2.8"
+                />
+                <rect
+                  x="45"
+                  y="32"
+                  width="10"
+                  height="16"
+                  fill="#ff6b93"
+                  stroke="#c93b60"
+                  stroke-width="2.2"
+                />
+                <!-- Box Base -->
+                <rect
+                  x="22"
+                  y="48"
+                  width="56"
+                  height="38"
+                  rx="6"
+                  fill="#ffb8cf"
+                  stroke="#c93b60"
+                  stroke-width="2.8"
+                />
+                <rect
+                  x="45"
+                  y="48"
+                  width="10"
+                  height="38"
+                  fill="#ff6b93"
+                  stroke="#c93b60"
+                  stroke-width="2.2"
+                />
+                <!-- Cute Heart on Box -->
+                <path
+                  d="M50 75 C50 75 39 68 39 62 C39 58.5 42 56.5 45 56.5 C47.3 56.5 49 58 50 59.8 C51 58 52.7 56.5 55 56.5 C58 56.5 61 58.5 61 62 C61 68 50 75 50 75 Z"
+                  fill="#fff0f5"
+                  stroke="#c93b60"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+            <span class="gift-label">GIFT 3</span>
+            <span class="gift-sub">Love Letter</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- SCREEN 3A: GIFT 1 (LOCAL MUSIC VIDEO PLAYER) -->
+      <section id="screen-gift-1" class="screen gift-detail-screen">
+        <button class="back-btn" data-back="screen-gifts">
+          <span class="back-arrow">←</span>
+          <span class="back-heart">💗</span>
+          <span>Back to Gifts</span>
+        </button>
+        <h2 id="music-heading" class="detail-title">
+          A song that reminds me of us
+        </h2>
+
+        <div class="music-player-card">
+          <!-- Spinning Vinyl -->
+          <div class="vinyl-box">
+            <div class="vinyl-disc" id="vinyl-disc">
+              <div class="vinyl-grooves"></div>
+              <div class="vinyl-label">
+                <span id="vinyl-label-text">Until I Found You</span>
+              </div>
+              <div class="vinyl-hole"></div>
+            </div>
+          </div>
+
+          <!-- Local Video & Audio Player -->
+          <div class="player-box">
+            <div class="video-container">
+              <video
+                id="local-song-video"
+                controls
+                playsinline
+                preload="metadata"
+              >
+                <source
+                  id="local-video-source"
+                  src="song.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+
+            <div class="song-meta">
+              <h3 id="display-song-title">UNTIL I FOUND YOU</h3>
+              <p id="display-song-artist">STEPHEN SANCHEZ</p>
+              <span id="player-status-text" class="player-status"
+                >Select or play your song video</span
+              >
+            </div>
+
+            <div class="controls-bar">
+              <span class="dot"></span>
+              <button
+                id="play-pause-btn"
+                class="play-circle-btn"
+                title="Play / Pause Video"
+              >
+                ▶
+              </button>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 3B: GIFT 2 (PHOTO MEMORIES) -->
+      <section id="screen-gift-2" class="screen gift-detail-screen">
+        <button class="back-btn" data-back="screen-gifts">
+          ← Back to Gifts
+        </button>
+        <h2 class="detail-title">Our sweetest memories 📸</h2>
+
+        <div class="polaroid-grid" id="polaroid-grid"></div>
+      </section>
+
+      <!-- SCREEN 3C: GIFT 3 (LOVE LETTER) -->
+      <section id="screen-gift-3" class="screen gift-detail-screen">
+        <button class="back-btn" data-back="screen-gifts">
+          ← Back to Gifts
+        </button>
+        <h2 class="detail-title">A little note for you 💌</h2>
+
+        <div class="letter-paper">
+          <p id="display-letter-body" class="letter-text"></p>
+          <div class="letter-footer">
+            <button id="send-kiss-btn" class="kiss-btn">
+              Send a Virtual Hug & Kiss 💖
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- CUSTOMIZATION MODAL -->
+    <div id="customizer-modal" class="modal-overlay">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>✨ Customize Your Love Website</h2>
+          <button id="close-modal-btn" class="close-modal">✕</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="form-group">
+            <label>Main Question Text</label>
+            <input type="text" id="input-question" />
+          </div>
+
+          <div class="form-group">
+            <label>"I Knew You'd Say Yes" Header</label>
+            <input type="text" id="input-yes-header" />
+          </div>
+
+          <hr class="divider" />
+          <h3>🎵 Gift 1: Your Song Video (From Device)</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Song Title</label>
+              <input type="text" id="input-song-title" />
+            </div>
+            <div class="form-group">
+              <label>Artist Name</label>
+              <input type="text" id="input-song-artist" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Choose Video File (MP4 / WebM / MOV)</label>
+            <input
+              type="file"
+              id="input-video-file"
+              accept="video/*"
+              class="photo-upload"
+            />
+            <small id="selected-video-name" class="helper-hint"
+              >Default: song.mp4 (or pick any video from your device)</small
+            >
+          </div>
+
+          <hr class="divider" />
+          <h3>📸 Gift 2: Memory Captions & Photos</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Photo 1 Caption</label>
+              <input type="text" id="input-cap-1" />
+              <input
+                type="file"
+                accept="image/*"
+                class="photo-upload"
+                data-idx="0"
+              />
+            </div>
+            <div class="form-group">
+              <label>Photo 2 Caption</label>
+              <input type="text" id="input-cap-2" />
+              <input
+                type="file"
+                accept="image/*"
+                class="photo-upload"
+                data-idx="1"
+              />
+            </div>
+            <div class="form-group">
+              <label>Photo 3 Caption</label>
+              <input type="text" id="input-cap-3" />
+              <input
+                type="file"
+                accept="image/*"
+                class="photo-upload"
+                data-idx="2"
+              />
+            </div>
+          </div>
+
+          <hr class="divider" />
+          <h3>💌 Gift 3: Love Letter</h3>
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea id="input-letter" rows="4"></textarea>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button id="reset-defaults-btn" class="secondary-btn">
+            Reset Defaults
+          </button>
+          <button id="save-custom-btn" class="primary-btn">
+            Save & Apply 💕
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
